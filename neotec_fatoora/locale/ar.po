@@ -1,0 +1,1091 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: neotec_fatoora 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "1100 = Standard + Simplified, 1000 = Standard (B2B) only, 0100 = Simplified (B2C) only"
+msgstr "1100 = قياسية + مبسطة، 1000 = قياسية (بين المنشآت) فقط، 0100 = مبسطة (للمستهلكين) فقط"
+
+msgid "95% of calls faster than"
+msgstr "95% من الطلبات أسرع من"
+
+msgid "A ZATCA standard (B2B) invoice needs the buyer's {0}. Complete the customer and address, or set Invoice Type to Simplified."
+msgstr "الفاتورة الضريبية القياسية (بين المنشآت) تتطلب من بيانات المشتري: {0}. أكمل بيانات العميل والعنوان، أو اجعل نوع الفاتورة مبسطة."
+
+msgid "A reminder is sent 30 days before"
+msgstr "يُرسل تذكير قبل 30 يوماً"
+
+msgid "API Calls"
+msgstr "طلبات الواجهة"
+
+msgid "API Log"
+msgstr "سجل الواجهة البرمجية"
+
+msgid "Accepted"
+msgstr "مقبولة"
+
+msgid "Accepted On"
+msgstr "تاريخ القبول"
+
+msgid "Accepted by ZATCA"
+msgstr "مقبولة لدى الهيئة"
+
+msgid "Accepted with warnings"
+msgstr "مقبولة بتحذيرات"
+
+msgid "Accepted with warnings - review the response"
+msgstr "مقبولة مع تحذيرات - راجع رد الهيئة"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Additional No"
+msgstr "الرقم الإضافي"
+
+msgid "Age (hours)"
+msgstr "العمر (ساعات)"
+
+msgid "Alert Immediately On Rejection"
+msgstr "تنبيه فوري عند الرفض"
+
+msgid "Alert When Not Accepted After (hours)"
+msgstr "التنبيه إذا لم تُقبل بعد (ساعات)"
+
+msgid "Alerts"
+msgstr "التنبيهات"
+
+msgid "Also Show Waiting And Rejected"
+msgstr "عرض المعلقة والمرفوضة أيضاً"
+
+msgid "Another ZATCA app is installed on this site: {0}. Make sure only one app sends each company's invoices to ZATCA."
+msgstr "يوجد تطبيق زاتكا آخر مثبت على هذا الموقع: {0}. تأكد أن تطبيقاً واحداً فقط يرسل فواتير كل شركة إلى زاتكا."
+
+msgid "Attach PDF/A-3 With Embedded XML To Standard Invoices"
+msgstr "إرفاق ملف PDF/A-3 مع XML مضمّن للفواتير القياسية"
+
+msgid "Attempts"
+msgstr "المحاولات"
+
+msgid "Attention"
+msgstr "يتطلب إجراء"
+
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Average response"
+msgstr "متوسط الاستجابة"
+
+msgid "B2B invoices not cleared"
+msgstr "فواتير B2B غير المعتمدة"
+
+msgid "B2C 24-hour reporting deadline"
+msgstr "مهلة الإبلاغ 24 ساعة لفواتير B2C"
+
+msgid "Bank Card"
+msgstr "بطاقة بنكية"
+
+msgid "Bank Transfer"
+msgstr "تحويل بنكي"
+
+msgid "Block Submit If Clearance Fails"
+msgstr "منع الاعتماد إذا فشل التخليص"
+
+msgid "Branch / Unit Name"
+msgstr "اسم الفرع / الوحدة"
+
+msgid "Building No (4 digits)"
+msgstr "رقم المبنى (4 أرقام)"
+
+msgid "Building No (ZATCA)"
+msgstr "رقم المبنى (الزكاة)"
+
+msgid "Building number must be exactly 4 digits."
+msgstr "يجب أن يتكون رقم المبنى من 4 أرقام بالضبط."
+
+msgid "CR Expiry Date"
+msgstr "تاريخ انتهاء السجل التجاري"
+
+msgid "CSID Renewal"
+msgstr "تجديد شهادة CSID"
+
+msgid "Calls"
+msgstr "الطلبات"
+
+msgid "Cash"
+msgstr "نقداً"
+
+msgid "Certificate"
+msgstr "الشهادة"
+
+msgid "Certificate Expires"
+msgstr "انتهاء الشهادة"
+
+msgid "Certificate expired"
+msgstr "انتهت صلاحية الشهادة"
+
+msgid "Certificate expires in {0} days"
+msgstr "تنتهي الشهادة خلال {0} يوماً"
+
+msgid "Chain"
+msgstr "السلسلة"
+
+msgid "Checking invoice chain and devices…"
+msgstr "جارٍ فحص سلسلة الفواتير والأجهزة…"
+
+msgid "Choose a period of one year or less"
+msgstr "اختر فترة لا تزيد عن سنة"
+
+msgid "City"
+msgstr "المدينة"
+
+msgid "Clearance"
+msgstr "الاعتماد"
+
+msgid "Cleared"
+msgstr "معتمدة (مخلصة)"
+
+msgid "Cleared (B2B)"
+msgstr "معتمدة (B2B)"
+
+msgid "Cleared XML (from ZATCA)"
+msgstr "ملف XML المعتمد (من الهيئة)"
+
+msgid "Cleared with Warnings"
+msgstr "معتمدة مع تحذيرات"
+
+msgid "Code"
+msgstr "الرمز"
+
+msgid "Comma separated"
+msgstr "مفصولة بفواصل"
+
+msgid "Comma separated. Users with the Fatoora Manager role always get alerts"
+msgstr "مفصولة بفواصل. يتلقى أصحاب دور مدير الفوترة التنبيهات دائماً"
+
+msgid "Commercial Registration / Other ID"
+msgstr "السجل التجاري / معرّف آخر"
+
+msgid "Commercial Registration No."
+msgstr "رقم السجل التجاري"
+
+msgid "Commercial Registration expires on {0}"
+msgstr "ينتهي السجل التجاري في {0}"
+
+msgid "Commercial Registration for {0} expires on {1}"
+msgstr "السجل التجاري لـ {0} ينتهي في {1}"
+
+msgid "Company"
+msgstr "الشركة"
+
+msgid "Company Name (Arabic)"
+msgstr "اسم الشركة (عربي)"
+
+msgid "Complete the seller's registered address (street, building no, district, postal code) and CR number first - they are sent to ZATCA."
+msgstr "أكمل العنوان المسجل للبائع (الشارع، رقم المبنى، الحي، الرمز البريدي) ورقم السجل التجاري أولاً، فهي تُرسل إلى الهيئة."
+
+msgid "Compliance CSID"
+msgstr "شهادة الامتثال (CSID)"
+
+msgid "Compliance CSID Issued"
+msgstr "صدرت شهادة الامتثال"
+
+msgid "Compliance Check"
+msgstr "فحص الامتثال"
+
+msgid "Compliance Passed"
+msgstr "اجتاز فحص الامتثال"
+
+msgid "Compliance Request ID"
+msgstr "رقم طلب الامتثال"
+
+msgid "Compliance Secret (encrypted)"
+msgstr "سر الامتثال (مشفّر)"
+
+msgid "Compliance check passed: {0}{1}"
+msgstr "تم اجتياز فحص الامتثال: {0}{1}"
+
+msgid "Connect"
+msgstr "ربط"
+
+msgid "Connect to ZATCA"
+msgstr "الربط مع هيئة الزكاة"
+
+msgid "Connect to ZATCA ({0})"
+msgstr "الربط مع هيئة الزكاة ({0})"
+
+msgid "Connected to ZATCA"
+msgstr "تم الربط مع هيئة الزكاة"
+
+msgid "Connecting to ZATCA"
+msgstr "جارٍ الربط مع هيئة الزكاة"
+
+msgid "Count"
+msgstr "العدد"
+
+msgid "Credentials"
+msgstr "بيانات الاعتماد"
+
+msgid "Credit"
+msgstr "آجل / دائن"
+
+msgid "Credit / Debit Note Reason"
+msgstr "سبب إشعار الدائن / المدين"
+
+msgid "Credit Note"
+msgstr "إشعار دائن"
+
+msgid "Critical"
+msgstr "حرج"
+
+msgid "Customer"
+msgstr "العميل"
+
+msgid "Customer Type is Company"
+msgstr "نوع العميل شركة"
+
+msgid "Customer has VAT number"
+msgstr "للعميل رقم ضريبي"
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Debit Note"
+msgstr "إشعار مدين"
+
+msgid "Default Device For Company"
+msgstr "الجهاز الافتراضي للشركة"
+
+msgid "Device"
+msgstr "الجهاز"
+
+msgid "Device Name"
+msgstr "اسم الجهاز"
+
+msgid "Devices (EGS units)"
+msgstr "الأجهزة (وحدات EGS)"
+
+msgid "Difference"
+msgstr "الفرق"
+
+msgid "Difference = VAT on submitted invoices in ERPNext minus VAT accepted, waiting or Phase 1. Rejected invoices and invoices with no ZATCA record show up here."
+msgstr "الفرق = ضريبة الفواتير المعتمدة في ERPNext ناقص الضريبة المقبولة أو المعلقة أو المرحلة الأولى. تظهر هنا الفواتير المرفوضة والفواتير التي ليس لها سجل في زاتكا."
+
+msgid "District"
+msgstr "الحي"
+
+msgid "District (ZATCA)"
+msgstr "الحي (الزكاة)"
+
+msgid "Done. Device is active - invoices will now be signed and sent to ZATCA."
+msgstr "تم. الجهاز نشط، وستُوقَّع الفواتير وتُرسل إلى الهيئة من الآن."
+
+msgid "Download XML"
+msgstr "تنزيل XML"
+
+msgid "E-invoices"
+msgstr "الفواتير الإلكترونية"
+
+msgid "EGS Serial"
+msgstr "الرقم التسلسلي لوحدة الفوترة"
+
+msgid "EGS Unit"
+msgstr "وحدة الفوترة الإلكترونية"
+
+msgid "ERPNext Invoices"
+msgstr "فواتير ERPNext"
+
+msgid "Enter the 6-digit OTP from the Fatoora portal (fatoora.zatca.gov.sa > Onboard new solution unit)."
+msgstr "أدخل رمز OTP المكوّن من 6 أرقام من بوابة فاتورة (fatoora.zatca.gov.sa > تسجيل وحدة حل جديدة)."
+
+msgid "Environment"
+msgstr "البيئة"
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "Errors"
+msgstr "الأخطاء"
+
+msgid "Every simplified invoice has been reported."
+msgstr "تم الإبلاغ عن جميع الفواتير المبسطة."
+
+msgid "Every standard invoice is cleared."
+msgstr "تم اعتماد جميع الفواتير الضريبية."
+
+msgid "Every submitted invoice has a ZATCA record."
+msgstr "لكل فاتورة معتمدة سجل في زاتكا."
+
+msgid "Expired"
+msgstr "منتهية"
+
+msgid "Extra Alert Emails"
+msgstr "بريد إضافي للتنبيهات"
+
+msgid "Extra Daily Summary Emails"
+msgstr "بريد إضافي للملخص اليومي"
+
+msgid "FAILED: {0}"
+msgstr "فشل: {0}"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Failed calls"
+msgstr "طلبات فاشلة"
+
+msgid "Fatoora API Log"
+msgstr "سجل واجهة فاتورة"
+
+msgid "Fatoora Device"
+msgstr "جهاز فاتورة"
+
+msgid "Fatoora Invoice"
+msgstr "سجل فاتورة الزكاة"
+
+msgid "Fatoora Manager"
+msgstr "مسؤول الفوترة الإلكترونية"
+
+msgid "Fatoora QR image generation failed"
+msgstr "فشل إنشاء صورة رمز QR"
+
+msgid "Fatoora Settings"
+msgstr "إعدادات فاتورة"
+
+msgid "Fatoora Tax Invoice"
+msgstr "الفاتورة الضريبية (فاتورة)"
+
+msgid "Fatoora User"
+msgstr "مستخدم الفوترة"
+
+msgid "First Error / Warning"
+msgstr "أول خطأ / تحذير"
+
+msgid "Fix the data and issue a new invoice, or a credit note if it was already delivered."
+msgstr "صحّح البيانات وأصدر فاتورة جديدة، أو إشعاراً دائناً إذا سُلّمت الفاتورة."
+
+msgid "From"
+msgstr "من"
+
+msgid "From Date"
+msgstr "من تاريخ"
+
+msgid "Generating private key and CSR"
+msgstr "جارٍ إنشاء المفتاح الخاص وطلب الشهادة"
+
+msgid "Group By"
+msgstr "تجميع حسب"
+
+msgid "HTTP Status"
+msgstr "حالة HTTP"
+
+msgid "Health"
+msgstr "الحالة الصحية"
+
+msgid "Health Summary"
+msgstr "ملخص الحالة"
+
+msgid "Health check found critical problems. See the devices below."
+msgstr "وجد الفحص مشكلات حرجة. راجع الأجهزة أدناه."
+
+msgid "Health checked"
+msgstr "آخر فحص"
+
+msgid "Healthy"
+msgstr "سليم"
+
+msgid "Hours Since Issue"
+msgstr "ساعات منذ الإصدار"
+
+msgid "Hours left"
+msgstr "الساعات المتبقية"
+
+msgid "ID Type"
+msgstr "نوع المعرّف"
+
+msgid "Industry"
+msgstr "النشاط"
+
+msgid "Invoice"
+msgstr "فاتورة"
+
+msgid "Invoice Counter (ICV)"
+msgstr "عداد الفواتير (ICV)"
+
+msgid "Invoice Date"
+msgstr "تاريخ الفاتورة"
+
+msgid "Invoice Hash"
+msgstr "بصمة الفاتورة"
+
+msgid "Invoice Types"
+msgstr "أنواع الفواتير"
+
+msgid "Invoice counter (ICV)"
+msgstr "عداد الفواتير (ICV)"
+
+msgid "Invoice was not submitted (clearance failed and submit is blocked)"
+msgstr "لم تُعتمد الفاتورة (فشل الاعتماد والاعتماد محظور)"
+
+msgid "Invoices"
+msgstr "الفواتير"
+
+msgid "Invoices per day"
+msgstr "الفواتير يومياً"
+
+msgid "Invoices with no ZATCA record"
+msgstr "فواتير بدون سجل زاتكا"
+
+msgid "Issued On"
+msgstr "تاريخ الإصدار"
+
+msgid "Keep API Log For (days)"
+msgstr "الاحتفاظ بسجل الواجهة لمدة (أيام)"
+
+msgid "Kind"
+msgstr "الفئة"
+
+msgid "Last Accepted Invoice"
+msgstr "آخر فاتورة مقبولة"
+
+msgid "Last Attempt"
+msgstr "آخر محاولة"
+
+msgid "Last Failure"
+msgstr "آخر فشل"
+
+msgid "Last HTTP Status"
+msgstr "آخر حالة HTTP"
+
+msgid "Last Health Check"
+msgstr "آخر فحص"
+
+msgid "Last Message"
+msgstr "آخر رسالة"
+
+msgid "Last Response Time (ms)"
+msgstr "آخر زمن استجابة (مللي ثانية)"
+
+msgid "Last accepted"
+msgstr "آخر قبول"
+
+msgid "Last call"
+msgstr "آخر طلب"
+
+msgid "Last failure"
+msgstr "آخر فشل"
+
+msgid "Last message"
+msgstr "آخر رسالة"
+
+msgid "Latest"
+msgstr "الأحدث"
+
+msgid "Latest Invoice"
+msgstr "أحدث فاتورة"
+
+msgid "Latest activity"
+msgstr "آخر النشاطات"
+
+msgid "Leave empty to use this device for all invoices of the company"
+msgstr "اتركه فارغاً لاستخدام هذا الجهاز لكل فواتير الشركة"
+
+msgid "Log"
+msgstr "السجل"
+
+msgid "Log Every ZATCA API Call"
+msgstr "تسجيل كل طلب إلى زاتكا"
+
+msgid "Log in to <b>fatoora.zatca.gov.sa</b> → Onboard New Solution Unit/Device → generate an OTP (valid 1 hour) and paste it here."
+msgstr "سجّل الدخول إلى <b>fatoora.zatca.gov.sa</b> ← تسجيل وحدة/جهاز حل جديد ← أنشئ رمز OTP (صالح لساعة) والصقه هنا."
+
+msgid "Message"
+msgstr "الرسالة"
+
+msgid "Messages"
+msgstr "الرسائل"
+
+msgid "Monitoring"
+msgstr "المراقبة"
+
+msgid "Must Reach ZATCA By"
+msgstr "يجب أن تصل إلى زاتكا قبل"
+
+msgid "Need attention"
+msgstr "تحتاج متابعة"
+
+msgid "Network Error"
+msgstr "خطأ في الشبكة"
+
+msgid "Network errors"
+msgstr "أخطاء الشبكة"
+
+msgid "No ZATCA device yet. Create a Fatoora Device for each company or branch."
+msgstr "لا يوجد جهاز زاتكا بعد. أنشئ جهاز فاتورة لكل شركة أو فرع."
+
+msgid "No ZATCA record"
+msgstr "لا يوجد سجل زاتكا"
+
+msgid "No ZATCA record for this invoice"
+msgstr "لا يوجد سجل زكاة لهذه الفاتورة"
+
+msgid "No errors or warnings in this period."
+msgstr "لا أخطاء ولا تحذيرات في هذه الفترة."
+
+msgid "None."
+msgstr "لا يوجد."
+
+msgid "Not Checked"
+msgstr "لم يُفحص"
+
+msgid "Not Defined"
+msgstr "غير محدد"
+
+msgid "Not Onboarded"
+msgstr "غير مربوط"
+
+msgid "Not cleared - do not share with buyer"
+msgstr "غير معتمدة - لا ترسلها للمشتري"
+
+msgid "Not connected to ZATCA ({0})"
+msgstr "غير مرتبط بزاتكا ({0})"
+
+msgid "Not on the Production environment ({0})"
+msgstr "ليس على بيئة الإنتاج ({0})"
+
+msgid "Not permitted"
+msgstr "غير مسموح"
+
+msgid "Nothing to send"
+msgstr "لا يوجد ما يُرسل"
+
+msgid "Onboarded On"
+msgstr "تاريخ الربط"
+
+msgid "Onboarding Log"
+msgstr "سجل الربط"
+
+msgid "Only Needing Attention"
+msgstr "ما يحتاج متابعة فقط"
+
+msgid "Operation"
+msgstr "العملية"
+
+msgid "Other"
+msgstr "أخرى"
+
+msgid "Other ZATCA Apps On This Site"
+msgstr "تطبيقات زاتكا أخرى على هذا الموقع"
+
+msgid "PDF/A-3 with XML"
+msgstr "ملف PDF/A-3 مع XML"
+
+msgid "POS Profile (optional)"
+msgstr "ملف نقطة البيع (اختياري)"
+
+msgid "Past 24-hour deadline"
+msgstr "تجاوزت مهلة 24 ساعة"
+
+msgid "Past 24h Deadline"
+msgstr "تجاوزت مهلة 24 ساعة"
+
+msgid "Past the 24-hour reporting deadline by {0} hours"
+msgstr "تجاوزت مهلة الإبلاغ (24 ساعة) بـ {0} ساعات"
+
+msgid "Payload"
+msgstr "المحتوى"
+
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+msgid "Phase"
+msgstr "المرحلة"
+
+msgid "Phase 1"
+msgstr "المرحلة الأولى"
+
+msgid "Phase 1 (Generation)"
+msgstr "المرحلة الأولى (الإصدار)"
+
+msgid "Phase 1 (QR only)"
+msgstr "المرحلة الأولى (رمز QR فقط)"
+
+msgid "Phase 2 (Integration)"
+msgstr "المرحلة الثانية (الربط والتكامل)"
+
+msgid "Postal Code (5 digits)"
+msgstr "الرمز البريدي (5 أرقام)"
+
+msgid "Postal code must be exactly 5 digits."
+msgstr "يجب أن يتكون الرمز البريدي من 5 أرقام بالضبط."
+
+msgid "Previous Hash"
+msgstr "البصمة السابقة"
+
+msgid "Previous Invoice Hash (PIH)"
+msgstr "بصمة الفاتورة السابقة (PIH)"
+
+msgid "Private Key (encrypted)"
+msgstr "المفتاح الخاص (مشفّر)"
+
+msgid "Problem"
+msgstr "المشكلة"
+
+msgid "Production"
+msgstr "الإنتاج"
+
+msgid "Production CSID"
+msgstr "شهادة الإنتاج (CSID)"
+
+msgid "Production Secret (encrypted)"
+msgstr "سر الإنتاج (مشفّر)"
+
+msgid "QR (TLV base64)"
+msgstr "رمز QR (TLV base64)"
+
+msgid "Queued"
+msgstr "في قائمة الانتظار"
+
+msgid "Re-onboard (new OTP)"
+msgstr "إعادة الربط (رمز OTP جديد)"
+
+msgid "Re-onboard the device with a new OTP before expiry to keep issuing invoices."
+msgstr "أعد ربط الجهاز برمز OTP جديد قبل انتهاء الشهادة لمواصلة إصدار الفواتير."
+
+msgid "Reason"
+msgstr "السبب"
+
+msgid "Reference Type"
+msgstr "نوع المرجع"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Refresh every minute"
+msgstr "تحديث كل دقيقة"
+
+msgid "Rejected"
+msgstr "مرفوضة"
+
+msgid "Rejected - fix and issue a credit note / new invoice"
+msgstr "مرفوضة - صحّحها وأصدر إشعاراً دائناً / فاتورة جديدة"
+
+msgid "Rejected By ZATCA"
+msgstr "مرفوضة من زاتكا"
+
+msgid "Renew the CR and update it on the ZATCA device {0} so invoices keep the right seller ID."
+msgstr "جدّد السجل التجاري وحدّثه في جهاز الزكاة {0} لتبقى بيانات البائع صحيحة في الفواتير."
+
+msgid "Report Simplified Invoices Immediately"
+msgstr "الإبلاغ عن الفواتير المبسطة فوراً"
+
+msgid "Report now - 24-hour B2C reporting window"
+msgstr "أبلغ الآن - مهلة 24 ساعة للفواتير المبسطة"
+
+msgid "Reported"
+msgstr "مُبلّغ عنها"
+
+msgid "Reported (B2C)"
+msgstr "مُبلّغ عنها (B2C)"
+
+msgid "Reported with Warnings"
+msgstr "مُبلّغ عنها مع تحذيرات"
+
+msgid "Reporting"
+msgstr "الإبلاغ"
+
+msgid "Reports"
+msgstr "التقارير"
+
+msgid "Requesting compliance CSID with OTP"
+msgstr "جارٍ طلب شهادة الامتثال برمز OTP"
+
+msgid "Requesting production CSID"
+msgstr "جارٍ طلب شهادة الإنتاج"
+
+msgid "Resend all waiting"
+msgstr "إعادة إرسال كل المعلقة"
+
+msgid "Resend selected"
+msgstr "إعادة إرسال المحدد"
+
+msgid "Resend to ZATCA"
+msgstr "إعادة الإرسال للهيئة"
+
+msgid "Response"
+msgstr "الاستجابة"
+
+msgid "Response Body"
+msgstr "نص الاستجابة"
+
+msgid "Response Time (ms)"
+msgstr "زمن الاستجابة (مللي ثانية)"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Row {0}: item {1} has 0% VAT. Select a ZATCA Exemption Reason (VATEX code) on the invoice."
+msgstr "السطر {0}: الصنف {1} ضريبته 0%. اختر سبب الإعفاء (رمز VATEX) في الفاتورة."
+
+msgid "Run Health Check"
+msgstr "تشغيل الفحص"
+
+msgid "Run health check"
+msgstr "تشغيل الفحص"
+
+msgid "Sandbox"
+msgstr "بيئة المطورين"
+
+msgid "Sandbox uses the fixed OTP 123345."
+msgstr "بيئة المطورين تستخدم الرمز الثابت 123345."
+
+msgid "Select invoices first"
+msgstr "اختر الفواتير أولاً"
+
+msgid "Seller (as registered with ZATCA)"
+msgstr "البائع (كما هو مسجل لدى الهيئة)"
+
+msgid "Seller Legal Name"
+msgstr "الاسم القانوني للبائع"
+
+msgid "Seller Legal Name (Arabic)"
+msgstr "الاسم القانوني للبائع (عربي)"
+
+msgid "Send Daily Summary Email"
+msgstr "إرسال ملخص يومي بالبريد"
+
+msgid "Send Invoices To ZATCA"
+msgstr "إرسال الفواتير إلى زاتكا"
+
+msgid "Send every Pending and Failed invoice to ZATCA again, oldest first?"
+msgstr "إعادة إرسال كل الفواتير المعلقة والفاشلة إلى زاتكا، الأقدم أولاً؟"
+
+msgid "Send to ZATCA again"
+msgstr "إعادة الإرسال للهيئة"
+
+msgid "Sending to ZATCA is paused in Fatoora Settings. Invoices are signed and wait as Pending."
+msgstr "الإرسال إلى زاتكا متوقف في إعدادات فاتورة. تُوقَّع الفواتير وتنتظر كمعلقة."
+
+msgid "Sending to ZATCA is paused. Invoices are still signed and wait as Pending; they are sent when you switch it back on."
+msgstr "الإرسال إلى زاتكا متوقف. تُوقَّع الفواتير وتنتظر كمعلقة، وتُرسل عند إعادة التشغيل."
+
+msgid "Sending to ZATCA…"
+msgstr "جارٍ الإرسال إلى زاتكا…"
+
+msgid "Setup"
+msgstr "الإعداد"
+
+msgid "Signed XML"
+msgstr "ملف XML الموقّع"
+
+msgid "Signed, then cancelled in ERPNext"
+msgstr "موقّعة ثم أُلغيت في ERPNext"
+
+msgid "Simplified"
+msgstr "مبسطة"
+
+msgid "Simplified (B2C) invoices must be reported within 24 hours of issue"
+msgstr "يجب الإبلاغ عن الفواتير المبسطة (B2C) خلال 24 ساعة من إصدارها"
+
+msgid "Simplified invoices must reach ZATCA within 24 hours; alert earlier than that."
+msgstr "يجب أن تصل الفواتير المبسطة إلى زاتكا خلال 24 ساعة؛ اضبط التنبيه قبل ذلك."
+
+msgid "Simulation"
+msgstr "بيئة المحاكاة"
+
+msgid "Since"
+msgstr "منذ"
+
+msgid "Slow Call Threshold (seconds)"
+msgstr "حد الطلب البطيء (ثوانٍ)"
+
+msgid "Standard"
+msgstr "قياسية"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Street"
+msgstr "الشارع"
+
+msgid "Submitted invoices with no ZATCA record"
+msgstr "فواتير معتمدة بدون سجل زاتكا"
+
+msgid "Tax Invoice"
+msgstr "فاتورة ضريبية"
+
+msgid "These invoices are in the ZATCA chain. If they reached ZATCA, issue a credit note."
+msgstr "هذه الفواتير ضمن سلسلة زاتكا. إذا وصلت إلى زاتكا فأصدر إشعاراً دائناً."
+
+msgid "These invoices need attention. Open ZATCA Monitor for details and to resend:"
+msgstr "هذه الفواتير تحتاج إلى متابعة. افتح مراقبة زاتكا للتفاصيل وإعادة الإرسال:"
+
+msgid "This device has signed invoices and cannot be deleted."
+msgstr "هذا الجهاز لديه فواتير موقّعة ولا يمكن حذفه."
+
+msgid "This invoice has no ZATCA XML yet"
+msgstr "لا يوجد ملف XML للزكاة لهذه الفاتورة بعد"
+
+msgid "This invoice was already {0} by ZATCA and cannot be cancelled. Issue a Credit Note (Return) instead."
+msgstr "هذه الفاتورة {0} لدى الهيئة ولا يمكن إلغاؤها. أصدر إشعاراً دائناً (مرتجع) بدلاً من ذلك."
+
+msgid "Time"
+msgstr "الوقت"
+
+msgid "To"
+msgstr "إلى"
+
+msgid "To Date"
+msgstr "إلى تاريخ"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Top errors and warnings"
+msgstr "أكثر الأخطاء والتحذيرات"
+
+msgid "Total"
+msgstr "الإجمالي"
+
+msgid "Total With VAT"
+msgstr "الإجمالي شامل الضريبة"
+
+msgid "Treat As Standard (B2B) When"
+msgstr "اعتبارها قياسية (بين المنشآت) عندما"
+
+msgid "Type"
+msgstr "النوع"
+
+msgid "UOM"
+msgstr "وحدة القياس"
+
+msgid "Untick to pause all ZATCA submissions on this site (invoices still get Phase 1 QR codes if a Phase 1 device exists)"
+msgstr "ألغِ التحديد لإيقاف كل الإرسال إلى زاتكا على هذا الموقع (تحصل الفواتير على رمز QR للمرحلة الأولى إن وُجد جهاز للمرحلة الأولى)"
+
+msgid "Updated"
+msgstr "آخر تحديث"
+
+msgid "Used as the registration name sent to ZATCA when filled; both names print on invoices"
+msgstr "يُستخدم كاسم التسجيل المرسل للهيئة عند تعبئته، ويُطبع الاسمان على الفواتير"
+
+msgid "Usually: no device for the company or POS profile, or the device was not connected when the invoice was submitted."
+msgstr "غالباً: لا يوجد جهاز للشركة أو لنقطة البيع، أو لم يكن الجهاز مرتبطاً عند اعتماد الفاتورة."
+
+msgid "VAT"
+msgstr "ضريبة القيمة المضافة"
+
+msgid "VAT Accepted"
+msgstr "الضريبة المقبولة"
+
+msgid "VAT Exemption Reason (for 0% lines)"
+msgstr "سبب الإعفاء الضريبي (لبنود 0%)"
+
+msgid "VAT Number (15 digits)"
+msgstr "الرقم الضريبي (15 رقماً)"
+
+msgid "VAT Phase 1"
+msgstr "ضريبة المرحلة الأولى"
+
+msgid "VAT Rejected"
+msgstr "الضريبة المرفوضة"
+
+msgid "VAT Waiting"
+msgstr "الضريبة المعلقة"
+
+msgid "VAT accepted by ZATCA"
+msgstr "الضريبة المقبولة من زاتكا"
+
+msgid "VAT in ERPNext"
+msgstr "الضريبة في ERPNext"
+
+msgid "VAT number must be 15 digits, starting and ending with 3."
+msgstr "يجب أن يتكون الرقم الضريبي من 15 رقماً يبدأ وينتهي بالرقم 3."
+
+msgid "VAT number or other ID (Customer > ZATCA ID)"
+msgstr "الرقم الضريبي أو معرّف آخر (العميل > معرّف الزكاة)"
+
+msgid "VAT number, environment and invoice types are locked after onboarding. Create a new device instead."
+msgstr "الرقم الضريبي والبيئة وأنواع الفواتير مقفلة بعد الربط. أنشئ جهازاً جديداً بدلاً من ذلك."
+
+msgid "VAT: ERPNext vs ZATCA"
+msgstr "الضريبة: ERPNext مقابل زاتكا"
+
+msgid "Waiting"
+msgstr "معلقة"
+
+msgid "Waiting For ZATCA"
+msgstr "بانتظار زاتكا"
+
+msgid "Waiting to be reported"
+msgstr "بانتظار الإبلاغ"
+
+msgid "Waiting to send"
+msgstr "بانتظار الإرسال"
+
+msgid "Warn Before Certificate Expiry (days)"
+msgstr "التنبيه قبل انتهاء الشهادة (أيام)"
+
+msgid "Warning"
+msgstr "تحذير"
+
+msgid "Warnings"
+msgstr "التحذيرات"
+
+msgid "With warnings"
+msgstr "بتحذيرات"
+
+msgid "ZATCA"
+msgstr "هيئة الزكاة والضريبة والجمارك"
+
+msgid "ZATCA - buyer details missing"
+msgstr "الزكاة - بيانات المشتري ناقصة"
+
+msgid "ZATCA API, last 24 hours"
+msgstr "واجهة زاتكا، آخر 24 ساعة"
+
+msgid "ZATCA Buyer ID Number"
+msgstr "رقم معرّف المشتري (الزكاة)"
+
+msgid "ZATCA Buyer ID Type"
+msgstr "نوع معرّف المشتري (الزكاة)"
+
+msgid "ZATCA Compliance Audit"
+msgstr "تدقيق الامتثال للفوترة الإلكترونية"
+
+msgid "ZATCA E-Invoicing"
+msgstr "الفوترة الإلكترونية (زاتكا)"
+
+msgid "ZATCA Environment"
+msgstr "بيئة الهيئة"
+
+msgid "ZATCA Error Analysis"
+msgstr "تحليل أخطاء زاتكا"
+
+msgid "ZATCA Invoice Type"
+msgstr "نوع فاتورة الزكاة"
+
+msgid "ZATCA Log"
+msgstr "سجل الزكاة"
+
+msgid "ZATCA Missing Invoices"
+msgstr "الفواتير غير المرسلة إلى زاتكا"
+
+msgid "ZATCA Monitor"
+msgstr "مراقبة زاتكا"
+
+msgid "ZATCA Payment Means"
+msgstr "وسيلة الدفع (الزكاة)"
+
+msgid "ZATCA QR"
+msgstr "رمز QR للزكاة"
+
+msgid "ZATCA Record"
+msgstr "سجل الزكاة"
+
+msgid "ZATCA Records"
+msgstr "سجلات زاتكا"
+
+msgid "ZATCA Response"
+msgstr "رد الهيئة"
+
+msgid "ZATCA Status"
+msgstr "حالة الزكاة"
+
+msgid "ZATCA UUID"
+msgstr "المعرّف الفريد (الزكاة)"
+
+msgid "ZATCA Unit Code (UN/ECE)"
+msgstr "رمز الوحدة للزكاة (UN/ECE)"
+
+msgid "ZATCA VAT Reconciliation"
+msgstr "مطابقة الضريبة مع زاتكا"
+
+msgid "ZATCA certificate for {0} expires on {1}"
+msgstr "شهادة الزكاة للجهاز {0} تنتهي في {1}"
+
+msgid "ZATCA clearance failed: {0}"
+msgstr "فشل التخليص لدى الهيئة: {0}"
+
+msgid "ZATCA device {0} is not onboarded yet (status: {1}). Open it and click 'Connect to ZATCA'."
+msgstr "جهاز الزكاة {0} غير مربوط بعد (الحالة: {1}). افتحه واضغط \"الربط مع هيئة الزكاة\"."
+
+msgid "ZATCA device {0} needs attention"
+msgstr "جهاز زاتكا {0} يحتاج إلى متابعة"
+
+msgid "ZATCA onboarding failed"
+msgstr "فشل الربط مع الهيئة"
+
+msgid "ZATCA records"
+msgstr "سجلات زاتكا"
+
+msgid "ZATCA rejected invoice {0}"
+msgstr "رفضت زاتكا الفاتورة {0}"
+
+msgid "ZATCA rejected {0} ({1}, {2})."
+msgstr "رفضت زاتكا {0} ({1}، {2})."
+
+msgid "ZATCA send failed"
+msgstr "فشل الإرسال للهيئة"
+
+msgid "ZATCA status"
+msgstr "حالة زاتكا"
+
+msgid "ZATCA: {0}"
+msgstr "الزكاة: {0}"
+
+msgid "building number"
+msgstr "رقم المبنى"
+
+msgid "city"
+msgstr "المدينة"
+
+msgid "customer name"
+msgstr "اسم العميل"
+
+msgid "days"
+msgstr "أيام"
+
+msgid "deadline passed"
+msgstr "تجاوزت المهلة"
+
+msgid "district"
+msgstr "الحي"
+
+msgid "postal code"
+msgstr "الرمز البريدي"
+
+msgid "street (Address Line 1)"
+msgstr "الشارع (سطر العنوان 1)"
+
+msgid "{0} h late"
+msgstr "متأخرة {0} ساعة"
+
+msgid "{0} hours left to report"
+msgstr "متبقٍ {0} ساعات للإبلاغ"
+
+msgid "{0} hours left to report this invoice to ZATCA"
+msgstr "متبقٍ {0} ساعات للإبلاغ عن هذه الفاتورة إلى زاتكا"
+
+msgid "{0} invoices are not yet accepted by ZATCA"
+msgstr "{0} فواتير لم تقبلها الهيئة بعد"
+
+msgid "{0} is installed on this site and already includes ZATCA e-invoicing. Use it instead of Neotec Fatoora."
+msgstr "{0} مثبت على هذا الموقع ويتضمن الفوترة الإلكترونية لزاتكا. استخدمه بدلاً من Neotec Fatoora."
+
+msgid "{0} is not a valid email address"
+msgstr "{0} ليس بريداً إلكترونياً صحيحاً"
+
+msgid "{0} rejected in 7 days"
+msgstr "{0} مرفوضة خلال 7 أيام"
+
+msgid "{0} simplified invoices passed the 24-hour reporting deadline"
+msgstr "{0} فواتير مبسطة تجاوزت مهلة الإبلاغ (24 ساعة)"
+
+msgid "{} Rejected"
+msgstr "{} مرفوضة"
+
+msgid "{} Waiting"
+msgstr "{} معلقة"
+

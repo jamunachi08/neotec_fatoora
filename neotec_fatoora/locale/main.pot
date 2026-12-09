@@ -1,0 +1,1089 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: neotec_fatoora 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "1100 = Standard + Simplified, 1000 = Standard (B2B) only, 0100 = Simplified (B2C) only"
+msgstr ""
+
+msgid "95% of calls faster than"
+msgstr ""
+
+msgid "A ZATCA standard (B2B) invoice needs the buyer's {0}. Complete the customer and address, or set Invoice Type to Simplified."
+msgstr ""
+
+msgid "A reminder is sent 30 days before"
+msgstr ""
+
+msgid "API Calls"
+msgstr ""
+
+msgid "API Log"
+msgstr ""
+
+msgid "Accepted"
+msgstr ""
+
+msgid "Accepted On"
+msgstr ""
+
+msgid "Accepted by ZATCA"
+msgstr ""
+
+msgid "Accepted with warnings"
+msgstr ""
+
+msgid "Accepted with warnings - review the response"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Additional No"
+msgstr ""
+
+msgid "Age (hours)"
+msgstr ""
+
+msgid "Alert Immediately On Rejection"
+msgstr ""
+
+msgid "Alert When Not Accepted After (hours)"
+msgstr ""
+
+msgid "Alerts"
+msgstr ""
+
+msgid "Also Show Waiting And Rejected"
+msgstr ""
+
+msgid "Another ZATCA app is installed on this site: {0}. Make sure only one app sends each company's invoices to ZATCA."
+msgstr ""
+
+msgid "Attach PDF/A-3 With Embedded XML To Standard Invoices"
+msgstr ""
+
+msgid "Attempts"
+msgstr ""
+
+msgid "Attention"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Average response"
+msgstr ""
+
+msgid "B2B invoices not cleared"
+msgstr ""
+
+msgid "B2C 24-hour reporting deadline"
+msgstr ""
+
+msgid "Bank Card"
+msgstr ""
+
+msgid "Bank Transfer"
+msgstr ""
+
+msgid "Block Submit If Clearance Fails"
+msgstr ""
+
+msgid "Branch / Unit Name"
+msgstr ""
+
+msgid "Building No (4 digits)"
+msgstr ""
+
+msgid "Building No (ZATCA)"
+msgstr ""
+
+msgid "Building number must be exactly 4 digits."
+msgstr ""
+
+msgid "CR Expiry Date"
+msgstr ""
+
+msgid "CSID Renewal"
+msgstr ""
+
+msgid "Calls"
+msgstr ""
+
+msgid "Cash"
+msgstr ""
+
+msgid "Certificate"
+msgstr ""
+
+msgid "Certificate Expires"
+msgstr ""
+
+msgid "Certificate expired"
+msgstr ""
+
+msgid "Certificate expires in {0} days"
+msgstr ""
+
+msgid "Chain"
+msgstr ""
+
+msgid "Checking invoice chain and devices…"
+msgstr ""
+
+msgid "Choose a period of one year or less"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "Clearance"
+msgstr ""
+
+msgid "Cleared"
+msgstr ""
+
+msgid "Cleared (B2B)"
+msgstr ""
+
+msgid "Cleared XML (from ZATCA)"
+msgstr ""
+
+msgid "Cleared with Warnings"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Comma separated"
+msgstr ""
+
+msgid "Comma separated. Users with the Fatoora Manager role always get alerts"
+msgstr ""
+
+msgid "Commercial Registration / Other ID"
+msgstr ""
+
+msgid "Commercial Registration No."
+msgstr ""
+
+msgid "Commercial Registration expires on {0}"
+msgstr ""
+
+msgid "Commercial Registration for {0} expires on {1}"
+msgstr ""
+
+msgid "Company"
+msgstr ""
+
+msgid "Company Name (Arabic)"
+msgstr ""
+
+msgid "Complete the seller's registered address (street, building no, district, postal code) and CR number first - they are sent to ZATCA."
+msgstr ""
+
+msgid "Compliance CSID"
+msgstr ""
+
+msgid "Compliance CSID Issued"
+msgstr ""
+
+msgid "Compliance Check"
+msgstr ""
+
+msgid "Compliance Passed"
+msgstr ""
+
+msgid "Compliance Request ID"
+msgstr ""
+
+msgid "Compliance Secret (encrypted)"
+msgstr ""
+
+msgid "Compliance check passed: {0}{1}"
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "Connect to ZATCA"
+msgstr ""
+
+msgid "Connect to ZATCA ({0})"
+msgstr ""
+
+msgid "Connected to ZATCA"
+msgstr ""
+
+msgid "Connecting to ZATCA"
+msgstr ""
+
+msgid "Count"
+msgstr ""
+
+msgid "Credentials"
+msgstr ""
+
+msgid "Credit"
+msgstr ""
+
+msgid "Credit / Debit Note Reason"
+msgstr ""
+
+msgid "Credit Note"
+msgstr ""
+
+msgid "Critical"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Customer Type is Company"
+msgstr ""
+
+msgid "Customer has VAT number"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Debit Note"
+msgstr ""
+
+msgid "Default Device For Company"
+msgstr ""
+
+msgid "Device"
+msgstr ""
+
+msgid "Device Name"
+msgstr ""
+
+msgid "Devices (EGS units)"
+msgstr ""
+
+msgid "Difference"
+msgstr ""
+
+msgid "Difference = VAT on submitted invoices in ERPNext minus VAT accepted, waiting or Phase 1. Rejected invoices and invoices with no ZATCA record show up here."
+msgstr ""
+
+msgid "District"
+msgstr ""
+
+msgid "District (ZATCA)"
+msgstr ""
+
+msgid "Done. Device is active - invoices will now be signed and sent to ZATCA."
+msgstr ""
+
+msgid "Download XML"
+msgstr ""
+
+msgid "E-invoices"
+msgstr ""
+
+msgid "EGS Serial"
+msgstr ""
+
+msgid "EGS Unit"
+msgstr ""
+
+msgid "ERPNext Invoices"
+msgstr ""
+
+msgid "Enter the 6-digit OTP from the Fatoora portal (fatoora.zatca.gov.sa > Onboard new solution unit)."
+msgstr ""
+
+msgid "Environment"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Errors"
+msgstr ""
+
+msgid "Every simplified invoice has been reported."
+msgstr ""
+
+msgid "Every standard invoice is cleared."
+msgstr ""
+
+msgid "Every submitted invoice has a ZATCA record."
+msgstr ""
+
+msgid "Expired"
+msgstr ""
+
+msgid "Extra Alert Emails"
+msgstr ""
+
+msgid "Extra Daily Summary Emails"
+msgstr ""
+
+msgid "FAILED: {0}"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Failed calls"
+msgstr ""
+
+msgid "Fatoora API Log"
+msgstr ""
+
+msgid "Fatoora Device"
+msgstr ""
+
+msgid "Fatoora Invoice"
+msgstr ""
+
+msgid "Fatoora Manager"
+msgstr ""
+
+msgid "Fatoora QR image generation failed"
+msgstr ""
+
+msgid "Fatoora Settings"
+msgstr ""
+
+msgid "Fatoora Tax Invoice"
+msgstr ""
+
+msgid "Fatoora User"
+msgstr ""
+
+msgid "First Error / Warning"
+msgstr ""
+
+msgid "Fix the data and issue a new invoice, or a credit note if it was already delivered."
+msgstr ""
+
+msgid "From"
+msgstr ""
+
+msgid "From Date"
+msgstr ""
+
+msgid "Generating private key and CSR"
+msgstr ""
+
+msgid "Group By"
+msgstr ""
+
+msgid "HTTP Status"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
+msgid "Health Summary"
+msgstr ""
+
+msgid "Health check found critical problems. See the devices below."
+msgstr ""
+
+msgid "Health checked"
+msgstr ""
+
+msgid "Healthy"
+msgstr ""
+
+msgid "Hours Since Issue"
+msgstr ""
+
+msgid "Hours left"
+msgstr ""
+
+msgid "ID Type"
+msgstr ""
+
+msgid "Industry"
+msgstr ""
+
+msgid "Invoice"
+msgstr ""
+
+msgid "Invoice Counter (ICV)"
+msgstr ""
+
+msgid "Invoice Date"
+msgstr ""
+
+msgid "Invoice Hash"
+msgstr ""
+
+msgid "Invoice Types"
+msgstr ""
+
+msgid "Invoice counter (ICV)"
+msgstr ""
+
+msgid "Invoice was not submitted (clearance failed and submit is blocked)"
+msgstr ""
+
+msgid "Invoices"
+msgstr ""
+
+msgid "Invoices per day"
+msgstr ""
+
+msgid "Invoices with no ZATCA record"
+msgstr ""
+
+msgid "Issued On"
+msgstr ""
+
+msgid "Keep API Log For (days)"
+msgstr ""
+
+msgid "Kind"
+msgstr ""
+
+msgid "Last Accepted Invoice"
+msgstr ""
+
+msgid "Last Attempt"
+msgstr ""
+
+msgid "Last Failure"
+msgstr ""
+
+msgid "Last HTTP Status"
+msgstr ""
+
+msgid "Last Health Check"
+msgstr ""
+
+msgid "Last Message"
+msgstr ""
+
+msgid "Last Response Time (ms)"
+msgstr ""
+
+msgid "Last accepted"
+msgstr ""
+
+msgid "Last call"
+msgstr ""
+
+msgid "Last failure"
+msgstr ""
+
+msgid "Last message"
+msgstr ""
+
+msgid "Latest"
+msgstr ""
+
+msgid "Latest Invoice"
+msgstr ""
+
+msgid "Latest activity"
+msgstr ""
+
+msgid "Leave empty to use this device for all invoices of the company"
+msgstr ""
+
+msgid "Log"
+msgstr ""
+
+msgid "Log Every ZATCA API Call"
+msgstr ""
+
+msgid "Log in to <b>fatoora.zatca.gov.sa</b> → Onboard New Solution Unit/Device → generate an OTP (valid 1 hour) and paste it here."
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Messages"
+msgstr ""
+
+msgid "Monitoring"
+msgstr ""
+
+msgid "Must Reach ZATCA By"
+msgstr ""
+
+msgid "Need attention"
+msgstr ""
+
+msgid "Network Error"
+msgstr ""
+
+msgid "Network errors"
+msgstr ""
+
+msgid "No ZATCA device yet. Create a Fatoora Device for each company or branch."
+msgstr ""
+
+msgid "No ZATCA record"
+msgstr ""
+
+msgid "No ZATCA record for this invoice"
+msgstr ""
+
+msgid "No errors or warnings in this period."
+msgstr ""
+
+msgid "None."
+msgstr ""
+
+msgid "Not Checked"
+msgstr ""
+
+msgid "Not Defined"
+msgstr ""
+
+msgid "Not Onboarded"
+msgstr ""
+
+msgid "Not cleared - do not share with buyer"
+msgstr ""
+
+msgid "Not connected to ZATCA ({0})"
+msgstr ""
+
+msgid "Not on the Production environment ({0})"
+msgstr ""
+
+msgid "Not permitted"
+msgstr ""
+
+msgid "Nothing to send"
+msgstr ""
+
+msgid "Onboarded On"
+msgstr ""
+
+msgid "Onboarding Log"
+msgstr ""
+
+msgid "Only Needing Attention"
+msgstr ""
+
+msgid "Operation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Other ZATCA Apps On This Site"
+msgstr ""
+
+msgid "PDF/A-3 with XML"
+msgstr ""
+
+msgid "POS Profile (optional)"
+msgstr ""
+
+msgid "Past 24-hour deadline"
+msgstr ""
+
+msgid "Past 24h Deadline"
+msgstr ""
+
+msgid "Past the 24-hour reporting deadline by {0} hours"
+msgstr ""
+
+msgid "Payload"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Phase"
+msgstr ""
+
+msgid "Phase 1"
+msgstr ""
+
+msgid "Phase 1 (Generation)"
+msgstr ""
+
+msgid "Phase 1 (QR only)"
+msgstr ""
+
+msgid "Phase 2 (Integration)"
+msgstr ""
+
+msgid "Postal Code (5 digits)"
+msgstr ""
+
+msgid "Postal code must be exactly 5 digits."
+msgstr ""
+
+msgid "Previous Hash"
+msgstr ""
+
+msgid "Previous Invoice Hash (PIH)"
+msgstr ""
+
+msgid "Private Key (encrypted)"
+msgstr ""
+
+msgid "Problem"
+msgstr ""
+
+msgid "Production"
+msgstr ""
+
+msgid "Production CSID"
+msgstr ""
+
+msgid "Production Secret (encrypted)"
+msgstr ""
+
+msgid "QR (TLV base64)"
+msgstr ""
+
+msgid "Queued"
+msgstr ""
+
+msgid "Re-onboard (new OTP)"
+msgstr ""
+
+msgid "Re-onboard the device with a new OTP before expiry to keep issuing invoices."
+msgstr ""
+
+msgid "Reason"
+msgstr ""
+
+msgid "Reference Type"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Refresh every minute"
+msgstr ""
+
+msgid "Rejected"
+msgstr ""
+
+msgid "Rejected - fix and issue a credit note / new invoice"
+msgstr ""
+
+msgid "Rejected By ZATCA"
+msgstr ""
+
+msgid "Renew the CR and update it on the ZATCA device {0} so invoices keep the right seller ID."
+msgstr ""
+
+msgid "Report Simplified Invoices Immediately"
+msgstr ""
+
+msgid "Report now - 24-hour B2C reporting window"
+msgstr ""
+
+msgid "Reported"
+msgstr ""
+
+msgid "Reported (B2C)"
+msgstr ""
+
+msgid "Reported with Warnings"
+msgstr ""
+
+msgid "Reporting"
+msgstr ""
+
+msgid "Reports"
+msgstr ""
+
+msgid "Requesting compliance CSID with OTP"
+msgstr ""
+
+msgid "Requesting production CSID"
+msgstr ""
+
+msgid "Resend all waiting"
+msgstr ""
+
+msgid "Resend selected"
+msgstr ""
+
+msgid "Resend to ZATCA"
+msgstr ""
+
+msgid "Response"
+msgstr ""
+
+msgid "Response Body"
+msgstr ""
+
+msgid "Response Time (ms)"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Row {0}: item {1} has 0% VAT. Select a ZATCA Exemption Reason (VATEX code) on the invoice."
+msgstr ""
+
+msgid "Run Health Check"
+msgstr ""
+
+msgid "Run health check"
+msgstr ""
+
+msgid "Sandbox"
+msgstr ""
+
+msgid "Sandbox uses the fixed OTP 123345."
+msgstr ""
+
+msgid "Select invoices first"
+msgstr ""
+
+msgid "Seller (as registered with ZATCA)"
+msgstr ""
+
+msgid "Seller Legal Name"
+msgstr ""
+
+msgid "Seller Legal Name (Arabic)"
+msgstr ""
+
+msgid "Send Daily Summary Email"
+msgstr ""
+
+msgid "Send Invoices To ZATCA"
+msgstr ""
+
+msgid "Send every Pending and Failed invoice to ZATCA again, oldest first?"
+msgstr ""
+
+msgid "Send to ZATCA again"
+msgstr ""
+
+msgid "Sending to ZATCA is paused in Fatoora Settings. Invoices are signed and wait as Pending."
+msgstr ""
+
+msgid "Sending to ZATCA is paused. Invoices are still signed and wait as Pending; they are sent when you switch it back on."
+msgstr ""
+
+msgid "Sending to ZATCA…"
+msgstr ""
+
+msgid "Setup"
+msgstr ""
+
+msgid "Signed XML"
+msgstr ""
+
+msgid "Signed, then cancelled in ERPNext"
+msgstr ""
+
+msgid "Simplified"
+msgstr ""
+
+msgid "Simplified (B2C) invoices must be reported within 24 hours of issue"
+msgstr ""
+
+msgid "Simplified invoices must reach ZATCA within 24 hours; alert earlier than that."
+msgstr ""
+
+msgid "Simulation"
+msgstr ""
+
+msgid "Since"
+msgstr ""
+
+msgid "Slow Call Threshold (seconds)"
+msgstr ""
+
+msgid "Standard"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Street"
+msgstr ""
+
+msgid "Submitted invoices with no ZATCA record"
+msgstr ""
+
+msgid "Tax Invoice"
+msgstr ""
+
+msgid "These invoices are in the ZATCA chain. If they reached ZATCA, issue a credit note."
+msgstr ""
+
+msgid "These invoices need attention. Open ZATCA Monitor for details and to resend:"
+msgstr ""
+
+msgid "This device has signed invoices and cannot be deleted."
+msgstr ""
+
+msgid "This invoice has no ZATCA XML yet"
+msgstr ""
+
+msgid "This invoice was already {0} by ZATCA and cannot be cancelled. Issue a Credit Note (Return) instead."
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "To"
+msgstr ""
+
+msgid "To Date"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Top errors and warnings"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Total With VAT"
+msgstr ""
+
+msgid "Treat As Standard (B2B) When"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "UOM"
+msgstr ""
+
+msgid "Untick to pause all ZATCA submissions on this site (invoices still get Phase 1 QR codes if a Phase 1 device exists)"
+msgstr ""
+
+msgid "Updated"
+msgstr ""
+
+msgid "Used as the registration name sent to ZATCA when filled; both names print on invoices"
+msgstr ""
+
+msgid "Usually: no device for the company or POS profile, or the device was not connected when the invoice was submitted."
+msgstr ""
+
+msgid "VAT"
+msgstr ""
+
+msgid "VAT Accepted"
+msgstr ""
+
+msgid "VAT Exemption Reason (for 0% lines)"
+msgstr ""
+
+msgid "VAT Number (15 digits)"
+msgstr ""
+
+msgid "VAT Phase 1"
+msgstr ""
+
+msgid "VAT Rejected"
+msgstr ""
+
+msgid "VAT Waiting"
+msgstr ""
+
+msgid "VAT accepted by ZATCA"
+msgstr ""
+
+msgid "VAT in ERPNext"
+msgstr ""
+
+msgid "VAT number must be 15 digits, starting and ending with 3."
+msgstr ""
+
+msgid "VAT number or other ID (Customer > ZATCA ID)"
+msgstr ""
+
+msgid "VAT number, environment and invoice types are locked after onboarding. Create a new device instead."
+msgstr ""
+
+msgid "VAT: ERPNext vs ZATCA"
+msgstr ""
+
+msgid "Waiting"
+msgstr ""
+
+msgid "Waiting For ZATCA"
+msgstr ""
+
+msgid "Waiting to be reported"
+msgstr ""
+
+msgid "Waiting to send"
+msgstr ""
+
+msgid "Warn Before Certificate Expiry (days)"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "With warnings"
+msgstr ""
+
+msgid "ZATCA"
+msgstr ""
+
+msgid "ZATCA - buyer details missing"
+msgstr ""
+
+msgid "ZATCA API, last 24 hours"
+msgstr ""
+
+msgid "ZATCA Buyer ID Number"
+msgstr ""
+
+msgid "ZATCA Buyer ID Type"
+msgstr ""
+
+msgid "ZATCA Compliance Audit"
+msgstr ""
+
+msgid "ZATCA E-Invoicing"
+msgstr ""
+
+msgid "ZATCA Environment"
+msgstr ""
+
+msgid "ZATCA Error Analysis"
+msgstr ""
+
+msgid "ZATCA Invoice Type"
+msgstr ""
+
+msgid "ZATCA Log"
+msgstr ""
+
+msgid "ZATCA Missing Invoices"
+msgstr ""
+
+msgid "ZATCA Monitor"
+msgstr ""
+
+msgid "ZATCA Payment Means"
+msgstr ""
+
+msgid "ZATCA QR"
+msgstr ""
+
+msgid "ZATCA Record"
+msgstr ""
+
+msgid "ZATCA Records"
+msgstr ""
+
+msgid "ZATCA Response"
+msgstr ""
+
+msgid "ZATCA Status"
+msgstr ""
+
+msgid "ZATCA UUID"
+msgstr ""
+
+msgid "ZATCA Unit Code (UN/ECE)"
+msgstr ""
+
+msgid "ZATCA VAT Reconciliation"
+msgstr ""
+
+msgid "ZATCA certificate for {0} expires on {1}"
+msgstr ""
+
+msgid "ZATCA clearance failed: {0}"
+msgstr ""
+
+msgid "ZATCA device {0} is not onboarded yet (status: {1}). Open it and click 'Connect to ZATCA'."
+msgstr ""
+
+msgid "ZATCA device {0} needs attention"
+msgstr ""
+
+msgid "ZATCA onboarding failed"
+msgstr ""
+
+msgid "ZATCA records"
+msgstr ""
+
+msgid "ZATCA rejected invoice {0}"
+msgstr ""
+
+msgid "ZATCA rejected {0} ({1}, {2})."
+msgstr ""
+
+msgid "ZATCA send failed"
+msgstr ""
+
+msgid "ZATCA status"
+msgstr ""
+
+msgid "ZATCA: {0}"
+msgstr ""
+
+msgid "building number"
+msgstr ""
+
+msgid "city"
+msgstr ""
+
+msgid "customer name"
+msgstr ""
+
+msgid "days"
+msgstr ""
+
+msgid "deadline passed"
+msgstr ""
+
+msgid "district"
+msgstr ""
+
+msgid "postal code"
+msgstr ""
+
+msgid "street (Address Line 1)"
+msgstr ""
+
+msgid "{0} h late"
+msgstr ""
+
+msgid "{0} hours left to report"
+msgstr ""
+
+msgid "{0} hours left to report this invoice to ZATCA"
+msgstr ""
+
+msgid "{0} invoices are not yet accepted by ZATCA"
+msgstr ""
+
+msgid "{0} is installed on this site and already includes ZATCA e-invoicing. Use it instead of Neotec Fatoora."
+msgstr ""
+
+msgid "{0} is not a valid email address"
+msgstr ""
+
+msgid "{0} rejected in 7 days"
+msgstr ""
+
+msgid "{0} simplified invoices passed the 24-hour reporting deadline"
+msgstr ""
+
+msgid "{} Rejected"
+msgstr ""
+
+msgid "{} Waiting"
+msgstr ""
+

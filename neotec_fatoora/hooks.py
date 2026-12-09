@@ -1,0 +1,48 @@
+app_name = "neotec_fatoora"
+app_title = "Neotec Fatoora"
+app_publisher = "Neotec Integrated Solutions"
+app_description = "ZATCA e-invoicing (Fatoora) Phase 1 and 2 for ERPNext, with complete monitoring"
+app_email = "support@neotec.ai"
+app_license = "Proprietary"
+required_apps = ["erpnext"]
+
+app_include_js = ["/assets/neotec_fatoora/js/fatoora_invoice_form.js"]
+
+before_install = "neotec_fatoora.install.before_install"
+after_install = "neotec_fatoora.install.after_install"
+after_migrate = "neotec_fatoora.install.after_migrate"
+
+doc_events = {
+	"Sales Invoice": {
+		"on_submit": "neotec_fatoora.fatoora.events.on_submit",
+		"before_cancel": "neotec_fatoora.fatoora.events.before_cancel",
+	},
+	"POS Invoice": {
+		"on_submit": "neotec_fatoora.fatoora.events.on_submit",
+		"before_cancel": "neotec_fatoora.fatoora.events.before_cancel",
+	},
+}
+
+scheduler_events = {
+	"cron": {
+		"*/10 * * * *": ["neotec_fatoora.fatoora.events.retry_pending"],
+		"0 7 * * *": ["neotec_fatoora.fatoora.monitor.daily_digest"],
+	},
+	"hourly": [
+		"neotec_fatoora.fatoora.events.alert_unsent",
+		"neotec_fatoora.fatoora.monitor.health_check",
+	],
+	"daily": [
+		"neotec_fatoora.fatoora.onboarding.certificate_expiry_alerts",
+		"neotec_fatoora.fatoora.monitor.purge_api_logs",
+	],
+}
+
+jinja = {
+	"methods": [
+		"neotec_fatoora.fatoora.utils.invoice_qr_image",
+		"neotec_fatoora.fatoora.utils.qr_image",
+	]
+}
+
+fixtures = []
